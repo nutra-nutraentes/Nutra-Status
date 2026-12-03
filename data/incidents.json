@@ -948,5 +948,15 @@
     "fim": "2026-11-24T20:46:52.668314446Z",
     "duracao_s": 37747,
     "issue": 95
+  },
+  {
+    "id": "api-web-1796270992",
+    "servico": "api-web",
+    "nome": "API Web",
+    "status": "offline",
+    "inicio": "2026-12-03T04:09:52.494893675Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 96
   }
 ]

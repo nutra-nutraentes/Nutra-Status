@@ -14,11 +14,11 @@
     "incidente": null
   },
   "api-web": {
-    "status": "online",
-    "desde": "2026-11-24T20:46:52.668314446Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-03T04:09:52.494893675Z",
+    "ultimo_aviso": "2026-12-03T04:09:52.494893675Z",
+    "issue": 96,
+    "incidente": "api-web-1796270992"
   },
   "arnut": {
     "status": "online",
@@ -30,7 +30,7 @@
   "cloudflare": {
     "status": "degradado",
     "desde": "2026-10-15T13:19:44.763452251Z",
-    "ultimo_aviso": "2026-12-02T04:07:52.886791053Z",
+    "ultimo_aviso": "2026-12-03T04:09:52.494893675Z",
     "issue": 1,
     "incidente": "cloudflare-1792070384"
   },
