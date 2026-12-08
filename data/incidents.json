@@ -955,8 +955,8 @@
     "nome": "API Web",
     "status": "offline",
     "inicio": "2026-12-03T04:09:52.494893675Z",
-    "fim": null,
-    "duracao_s": null,
+    "fim": "2026-12-08T11:43:25.418218457Z",
+    "duracao_s": 459212,
     "issue": 96
   }
 ]
