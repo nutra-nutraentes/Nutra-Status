@@ -1,31 +1,31 @@
 {
   "admin": {
-    "status": "offline",
-    "desde": "2026-12-17T15:59:01.127376411Z",
-    "ultimo_aviso": "2026-12-17T15:59:01.127376411Z",
-    "issue": 116,
-    "incidente": "admin-1797523141"
+    "status": "online",
+    "desde": "2026-12-17T16:08:51.125555282Z",
+    "ultimo_aviso": null,
+    "issue": null,
+    "incidente": null
   },
   "api": {
-    "status": "offline",
-    "desde": "2026-12-17T15:59:01.127376411Z",
-    "ultimo_aviso": "2026-12-17T15:59:01.127376411Z",
-    "issue": 108,
-    "incidente": "api-1797523141"
+    "status": "online",
+    "desde": "2026-12-17T16:08:51.125555282Z",
+    "ultimo_aviso": null,
+    "issue": null,
+    "incidente": null
   },
   "api-web": {
-    "status": "offline",
-    "desde": "2026-12-17T15:59:01.127376411Z",
-    "ultimo_aviso": "2026-12-17T15:59:01.127376411Z",
-    "issue": 109,
-    "incidente": "api-web-1797523141"
+    "status": "online",
+    "desde": "2026-12-17T16:08:51.125555282Z",
+    "ultimo_aviso": null,
+    "issue": null,
+    "incidente": null
   },
   "arnut": {
-    "status": "offline",
-    "desde": "2026-12-17T15:59:01.127376411Z",
-    "ultimo_aviso": "2026-12-17T15:59:01.127376411Z",
-    "issue": 112,
-    "incidente": "arnut-1797523141"
+    "status": "online",
+    "desde": "2026-12-17T16:08:51.125555282Z",
+    "ultimo_aviso": null,
+    "issue": null,
+    "incidente": null
   },
   "cloudflare": {
     "status": "degradado",
@@ -56,25 +56,25 @@
     "incidente": null
   },
   "easypanel": {
-    "status": "offline",
-    "desde": "2026-12-17T15:59:01.127376411Z",
-    "ultimo_aviso": "2026-12-17T15:59:01.127376411Z",
-    "issue": 114,
-    "incidente": "easypanel-1797523141"
+    "status": "online",
+    "desde": "2026-12-17T16:08:51.125555282Z",
+    "ultimo_aviso": null,
+    "issue": null,
+    "incidente": null
   },
   "engine": {
-    "status": "offline",
-    "desde": "2026-12-17T15:59:01.127376411Z",
-    "ultimo_aviso": "2026-12-17T15:59:01.127376411Z",
-    "issue": 110,
-    "incidente": "engine-1797523141"
+    "status": "online",
+    "desde": "2026-12-17T16:08:51.125555282Z",
+    "ultimo_aviso": null,
+    "issue": null,
+    "incidente": null
   },
   "engine-proxy": {
-    "status": "offline",
-    "desde": "2026-12-17T15:59:01.127376411Z",
-    "ultimo_aviso": "2026-12-17T15:59:01.127376411Z",
-    "issue": 111,
-    "incidente": "engine-proxy-1797523141"
+    "status": "online",
+    "desde": "2026-12-17T16:08:51.125555282Z",
+    "ultimo_aviso": null,
+    "issue": null,
+    "incidente": null
   },
   "firebase": {
     "status": "online",
@@ -91,25 +91,25 @@
     "incidente": null
   },
   "n8n": {
-    "status": "offline",
-    "desde": "2026-12-17T15:59:01.127376411Z",
-    "ultimo_aviso": "2026-12-17T15:59:01.127376411Z",
-    "issue": 113,
-    "incidente": "n8n-1797523141"
+    "status": "online",
+    "desde": "2026-12-17T16:08:51.125555282Z",
+    "ultimo_aviso": null,
+    "issue": null,
+    "incidente": null
   },
   "postgres": {
-    "status": "offline",
-    "desde": "2026-12-17T15:59:01.127376411Z",
-    "ultimo_aviso": "2026-12-17T15:59:01.127376411Z",
-    "issue": 117,
-    "incidente": "postgres-1797523141"
+    "status": "online",
+    "desde": "2026-12-17T16:08:51.125555282Z",
+    "ultimo_aviso": null,
+    "issue": null,
+    "incidente": null
   },
   "qdrant": {
-    "status": "offline",
-    "desde": "2026-12-17T15:59:01.127376411Z",
-    "ultimo_aviso": "2026-12-17T15:59:01.127376411Z",
-    "issue": 118,
-    "incidente": "qdrant-1797523141"
+    "status": "online",
+    "desde": "2026-12-17T16:08:51.125555282Z",
+    "ultimo_aviso": null,
+    "issue": null,
+    "incidente": null
   },
   "site": {
     "status": "online",
@@ -119,10 +119,10 @@
     "incidente": null
   },
   "workspace": {
-    "status": "offline",
-    "desde": "2026-12-17T15:59:01.127376411Z",
-    "ultimo_aviso": "2026-12-17T15:59:01.127376411Z",
-    "issue": 115,
-    "incidente": "workspace-1797523141"
+    "status": "online",
+    "desde": "2026-12-17T16:08:51.125555282Z",
+    "ultimo_aviso": null,
+    "issue": null,
+    "incidente": null
   }
 }
