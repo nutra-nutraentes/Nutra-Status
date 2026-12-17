@@ -1,31 +1,31 @@
 {
   "admin": {
-    "status": "online",
-    "desde": "2026-11-01T11:58:03.851723156Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-17T02:42:11.156816567Z",
+    "ultimo_aviso": "2026-12-17T02:42:11.156816567Z",
+    "issue": 105,
+    "incidente": "admin-1797475331"
   },
   "api": {
-    "status": "online",
-    "desde": "2026-11-01T11:58:03.851723156Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-17T02:42:11.156816567Z",
+    "ultimo_aviso": "2026-12-17T02:42:11.156816567Z",
+    "issue": 97,
+    "incidente": "api-1797475331"
   },
   "api-web": {
-    "status": "online",
-    "desde": "2026-12-08T11:43:25.418218457Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-17T02:42:11.156816567Z",
+    "ultimo_aviso": "2026-12-17T02:42:11.156816567Z",
+    "issue": 98,
+    "incidente": "api-web-1797475331"
   },
   "arnut": {
-    "status": "online",
-    "desde": "2026-10-28T19:00:39.740544643Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-17T02:42:11.156816567Z",
+    "ultimo_aviso": "2026-12-17T02:42:11.156816567Z",
+    "issue": 101,
+    "incidente": "arnut-1797475331"
   },
   "cloudflare": {
     "status": "degradado",
@@ -56,25 +56,25 @@
     "incidente": null
   },
   "easypanel": {
-    "status": "online",
-    "desde": "2026-11-01T11:58:03.851723156Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-17T02:42:11.156816567Z",
+    "ultimo_aviso": "2026-12-17T02:42:11.156816567Z",
+    "issue": 103,
+    "incidente": "easypanel-1797475331"
   },
   "engine": {
-    "status": "online",
-    "desde": "2026-10-28T19:00:39.740544643Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-17T02:42:11.156816567Z",
+    "ultimo_aviso": "2026-12-17T02:42:11.156816567Z",
+    "issue": 99,
+    "incidente": "engine-1797475331"
   },
   "engine-proxy": {
-    "status": "online",
-    "desde": "2026-11-01T11:58:03.851723156Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-17T02:42:11.156816567Z",
+    "ultimo_aviso": "2026-12-17T02:42:11.156816567Z",
+    "issue": 100,
+    "incidente": "engine-proxy-1797475331"
   },
   "firebase": {
     "status": "online",
@@ -91,25 +91,25 @@
     "incidente": null
   },
   "n8n": {
-    "status": "online",
-    "desde": "2026-11-01T11:58:03.851723156Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-17T02:42:11.156816567Z",
+    "ultimo_aviso": "2026-12-17T02:42:11.156816567Z",
+    "issue": 102,
+    "incidente": "n8n-1797475331"
   },
   "postgres": {
-    "status": "online",
-    "desde": "2026-11-01T11:58:03.851723156Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-17T02:42:11.156816567Z",
+    "ultimo_aviso": "2026-12-17T02:42:11.156816567Z",
+    "issue": 106,
+    "incidente": "postgres-1797475331"
   },
   "qdrant": {
-    "status": "online",
-    "desde": "2026-10-28T19:00:39.740544643Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-17T02:42:11.156816567Z",
+    "ultimo_aviso": "2026-12-17T02:42:11.156816567Z",
+    "issue": 107,
+    "incidente": "qdrant-1797475331"
   },
   "site": {
     "status": "online",
@@ -119,10 +119,10 @@
     "incidente": null
   },
   "workspace": {
-    "status": "online",
-    "desde": "2026-11-01T11:58:03.851723156Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-17T02:42:11.156816567Z",
+    "ultimo_aviso": "2026-12-17T02:42:11.156816567Z",
+    "issue": 104,
+    "incidente": "workspace-1797475331"
   }
 }
