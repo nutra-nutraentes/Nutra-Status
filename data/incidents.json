@@ -1185,8 +1185,8 @@
     "nome": "API",
     "status": "offline",
     "inicio": "2026-12-21T01:54:35.763630824Z",
-    "fim": null,
-    "duracao_s": null,
+    "fim": "2026-12-21T03:00:07.383513600Z",
+    "duracao_s": 3931,
     "issue": 119
   },
   {
@@ -1195,8 +1195,8 @@
     "nome": "API Web",
     "status": "offline",
     "inicio": "2026-12-21T01:54:35.763630824Z",
-    "fim": null,
-    "duracao_s": null,
+    "fim": "2026-12-21T03:00:07.383513600Z",
+    "duracao_s": 3931,
     "issue": 120
   },
   {
@@ -1205,8 +1205,8 @@
     "nome": "Engine",
     "status": "offline",
     "inicio": "2026-12-21T01:54:35.763630824Z",
-    "fim": null,
-    "duracao_s": null,
+    "fim": "2026-12-21T03:00:07.383513600Z",
+    "duracao_s": 3931,
     "issue": 121
   },
   {
@@ -1215,8 +1215,8 @@
     "nome": "Engine via API",
     "status": "offline",
     "inicio": "2026-12-21T01:54:35.763630824Z",
-    "fim": null,
-    "duracao_s": null,
+    "fim": "2026-12-21T03:00:07.383513600Z",
+    "duracao_s": 3931,
     "issue": 122
   },
   {
@@ -1225,8 +1225,8 @@
     "nome": "Arnut",
     "status": "offline",
     "inicio": "2026-12-21T01:54:35.763630824Z",
-    "fim": null,
-    "duracao_s": null,
+    "fim": "2026-12-21T03:00:07.383513600Z",
+    "duracao_s": 3931,
     "issue": 123
   },
   {
@@ -1235,8 +1235,8 @@
     "nome": "n8n",
     "status": "offline",
     "inicio": "2026-12-21T01:54:35.763630824Z",
-    "fim": null,
-    "duracao_s": null,
+    "fim": "2026-12-21T03:00:07.383513600Z",
+    "duracao_s": 3931,
     "issue": 124
   },
   {
@@ -1245,8 +1245,8 @@
     "nome": "EasyPanel",
     "status": "offline",
     "inicio": "2026-12-21T01:54:35.763630824Z",
-    "fim": null,
-    "duracao_s": null,
+    "fim": "2026-12-21T03:00:07.383513600Z",
+    "duracao_s": 3931,
     "issue": 125
   },
   {
@@ -1255,8 +1255,8 @@
     "nome": "Workspace",
     "status": "offline",
     "inicio": "2026-12-21T01:54:35.763630824Z",
-    "fim": null,
-    "duracao_s": null,
+    "fim": "2026-12-21T03:00:07.383513600Z",
+    "duracao_s": 3931,
     "issue": 126
   },
   {
@@ -1265,8 +1265,8 @@
     "nome": "Admin",
     "status": "offline",
     "inicio": "2026-12-21T01:54:35.763630824Z",
-    "fim": null,
-    "duracao_s": null,
+    "fim": "2026-12-21T03:00:07.383513600Z",
+    "duracao_s": 3931,
     "issue": 127
   },
   {
@@ -1275,8 +1275,8 @@
     "nome": "Postgres",
     "status": "offline",
     "inicio": "2026-12-21T01:54:35.763630824Z",
-    "fim": null,
-    "duracao_s": null,
+    "fim": "2026-12-21T03:00:07.383513600Z",
+    "duracao_s": 3931,
     "issue": 128
   },
   {
@@ -1285,8 +1285,8 @@
     "nome": "Qdrant",
     "status": "offline",
     "inicio": "2026-12-21T01:54:35.763630824Z",
-    "fim": null,
-    "duracao_s": null,
+    "fim": "2026-12-21T03:00:07.383513600Z",
+    "duracao_s": 3931,
     "issue": 129
   }
 ]
