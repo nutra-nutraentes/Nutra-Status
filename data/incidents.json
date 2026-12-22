@@ -1398,5 +1398,115 @@
     "fim": "2026-12-21T18:44:07.736392924Z",
     "duracao_s": 36522,
     "issue": 140
+  },
+  {
+    "id": "api-1797902088",
+    "servico": "api",
+    "nome": "API",
+    "status": "offline",
+    "inicio": "2026-12-22T01:14:48.610327151Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 141
+  },
+  {
+    "id": "api-web-1797902088",
+    "servico": "api-web",
+    "nome": "API Web",
+    "status": "offline",
+    "inicio": "2026-12-22T01:14:48.610327151Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 142
+  },
+  {
+    "id": "engine-1797902088",
+    "servico": "engine",
+    "nome": "Engine",
+    "status": "offline",
+    "inicio": "2026-12-22T01:14:48.610327151Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 143
+  },
+  {
+    "id": "engine-proxy-1797902088",
+    "servico": "engine-proxy",
+    "nome": "Engine via API",
+    "status": "offline",
+    "inicio": "2026-12-22T01:14:48.610327151Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 144
+  },
+  {
+    "id": "arnut-1797902088",
+    "servico": "arnut",
+    "nome": "Arnut",
+    "status": "offline",
+    "inicio": "2026-12-22T01:14:48.610327151Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 145
+  },
+  {
+    "id": "n8n-1797902088",
+    "servico": "n8n",
+    "nome": "n8n",
+    "status": "offline",
+    "inicio": "2026-12-22T01:14:48.610327151Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 146
+  },
+  {
+    "id": "easypanel-1797902088",
+    "servico": "easypanel",
+    "nome": "EasyPanel",
+    "status": "offline",
+    "inicio": "2026-12-22T01:14:48.610327151Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 147
+  },
+  {
+    "id": "workspace-1797902088",
+    "servico": "workspace",
+    "nome": "Workspace",
+    "status": "offline",
+    "inicio": "2026-12-22T01:14:48.610327151Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 148
+  },
+  {
+    "id": "admin-1797902088",
+    "servico": "admin",
+    "nome": "Admin",
+    "status": "offline",
+    "inicio": "2026-12-22T01:14:48.610327151Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 149
+  },
+  {
+    "id": "postgres-1797902088",
+    "servico": "postgres",
+    "nome": "Postgres",
+    "status": "offline",
+    "inicio": "2026-12-22T01:14:48.610327151Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 150
+  },
+  {
+    "id": "qdrant-1797902088",
+    "servico": "qdrant",
+    "nome": "Qdrant",
+    "status": "offline",
+    "inicio": "2026-12-22T01:14:48.610327151Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 151
   }
 ]
