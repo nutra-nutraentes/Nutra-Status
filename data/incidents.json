@@ -1618,5 +1618,55 @@
     "fim": "2026-12-23T08:30:35.056521960Z",
     "duracao_s": 24794,
     "issue": 162
+  },
+  {
+    "id": "api-1798042976",
+    "servico": "api",
+    "nome": "API",
+    "status": "offline",
+    "inicio": "2026-12-23T16:22:56.496037812Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 163
+  },
+  {
+    "id": "engine-proxy-1798042976",
+    "servico": "engine-proxy",
+    "nome": "Engine via API",
+    "status": "offline",
+    "inicio": "2026-12-23T16:22:56.496037812Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 164
+  },
+  {
+    "id": "easypanel-1798042976",
+    "servico": "easypanel",
+    "nome": "EasyPanel",
+    "status": "offline",
+    "inicio": "2026-12-23T16:22:56.496037812Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 165
+  },
+  {
+    "id": "workspace-1798042976",
+    "servico": "workspace",
+    "nome": "Workspace",
+    "status": "offline",
+    "inicio": "2026-12-23T16:22:56.496037812Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 166
+  },
+  {
+    "id": "admin-1798042976",
+    "servico": "admin",
+    "nome": "Admin",
+    "status": "offline",
+    "inicio": "2026-12-23T16:22:56.496037812Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 167
   }
 ]
