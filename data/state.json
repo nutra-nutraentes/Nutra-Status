@@ -21,11 +21,11 @@
     "incidente": "api-web-1797989840"
   },
   "arnut": {
-    "status": "online",
-    "desde": "2026-12-23T08:30:35.056521960Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-23T18:34:44.303015832Z",
+    "ultimo_aviso": "2026-12-23T18:34:44.303015832Z",
+    "issue": 169,
+    "incidente": "arnut-1798050884"
   },
   "cloudflare": {
     "status": "degradado",
@@ -63,11 +63,11 @@
     "incidente": "easypanel-1798042976"
   },
   "engine": {
-    "status": "online",
-    "desde": "2026-12-23T08:30:35.056521960Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-23T18:34:44.303015832Z",
+    "ultimo_aviso": "2026-12-23T18:34:44.303015832Z",
+    "issue": 168,
+    "incidente": "engine-1798050884"
   },
   "engine-proxy": {
     "status": "offline",
@@ -91,25 +91,25 @@
     "incidente": null
   },
   "n8n": {
-    "status": "online",
-    "desde": "2026-12-23T08:30:35.056521960Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-23T18:34:44.303015832Z",
+    "ultimo_aviso": "2026-12-23T18:34:44.303015832Z",
+    "issue": 170,
+    "incidente": "n8n-1798050884"
   },
   "postgres": {
-    "status": "online",
-    "desde": "2026-12-23T08:30:35.056521960Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-23T18:34:44.303015832Z",
+    "ultimo_aviso": "2026-12-23T18:34:44.303015832Z",
+    "issue": 171,
+    "incidente": "postgres-1798050884"
   },
   "qdrant": {
-    "status": "online",
-    "desde": "2026-12-23T08:30:35.056521960Z",
-    "ultimo_aviso": null,
-    "issue": null,
-    "incidente": null
+    "status": "offline",
+    "desde": "2026-12-23T18:34:44.303015832Z",
+    "ultimo_aviso": "2026-12-23T18:34:44.303015832Z",
+    "issue": 172,
+    "incidente": "qdrant-1798050884"
   },
   "site": {
     "status": "online",

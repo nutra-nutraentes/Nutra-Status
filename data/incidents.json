@@ -1668,5 +1668,55 @@
     "fim": null,
     "duracao_s": null,
     "issue": 167
+  },
+  {
+    "id": "engine-1798050884",
+    "servico": "engine",
+    "nome": "Engine",
+    "status": "offline",
+    "inicio": "2026-12-23T18:34:44.303015832Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 168
+  },
+  {
+    "id": "arnut-1798050884",
+    "servico": "arnut",
+    "nome": "Arnut",
+    "status": "offline",
+    "inicio": "2026-12-23T18:34:44.303015832Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 169
+  },
+  {
+    "id": "n8n-1798050884",
+    "servico": "n8n",
+    "nome": "n8n",
+    "status": "offline",
+    "inicio": "2026-12-23T18:34:44.303015832Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 170
+  },
+  {
+    "id": "postgres-1798050884",
+    "servico": "postgres",
+    "nome": "Postgres",
+    "status": "offline",
+    "inicio": "2026-12-23T18:34:44.303015832Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 171
+  },
+  {
+    "id": "qdrant-1798050884",
+    "servico": "qdrant",
+    "nome": "Qdrant",
+    "status": "offline",
+    "inicio": "2026-12-23T18:34:44.303015832Z",
+    "fim": null,
+    "duracao_s": null,
+    "issue": 172
   }
 ]
