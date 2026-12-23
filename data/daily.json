@@ -485,10 +485,10 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 1,
       "degradados": 0,
-      "uptime_pct": 0.0
+      "uptime_pct": 50.0
     }
   ],
   "api": [
@@ -977,10 +977,10 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 1,
       "degradados": 0,
-      "uptime_pct": 0.0
+      "uptime_pct": 50.0
     }
   ],
   "api-web": [
@@ -1469,8 +1469,8 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
-      "falhas": 1,
+      "checks": 2,
+      "falhas": 2,
       "degradados": 0,
       "uptime_pct": 0.0
     }
@@ -1961,10 +1961,10 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 1,
       "degradados": 0,
-      "uptime_pct": 0.0
+      "uptime_pct": 50.0
     }
   ],
   "cloudflare": [
@@ -2453,9 +2453,9 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 0,
-      "degradados": 1,
+      "degradados": 2,
       "uptime_pct": 100.0
     }
   ],
@@ -2945,7 +2945,7 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 0,
       "degradados": 0,
       "uptime_pct": 100.0
@@ -3437,7 +3437,7 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 0,
       "degradados": 0,
       "uptime_pct": 100.0
@@ -3929,7 +3929,7 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 0,
       "degradados": 0,
       "uptime_pct": 100.0
@@ -4421,10 +4421,10 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 1,
       "degradados": 0,
-      "uptime_pct": 0.0
+      "uptime_pct": 50.0
     }
   ],
   "engine": [
@@ -4913,10 +4913,10 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 1,
       "degradados": 0,
-      "uptime_pct": 0.0
+      "uptime_pct": 50.0
     }
   ],
   "engine-proxy": [
@@ -5405,10 +5405,10 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 1,
       "degradados": 0,
-      "uptime_pct": 0.0
+      "uptime_pct": 50.0
     }
   ],
   "firebase": [
@@ -5897,7 +5897,7 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 0,
       "degradados": 0,
       "uptime_pct": 100.0
@@ -6389,7 +6389,7 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 0,
       "degradados": 0,
       "uptime_pct": 100.0
@@ -6881,10 +6881,10 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 1,
       "degradados": 0,
-      "uptime_pct": 0.0
+      "uptime_pct": 50.0
     }
   ],
   "postgres": [
@@ -7373,10 +7373,10 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 1,
       "degradados": 0,
-      "uptime_pct": 0.0
+      "uptime_pct": 50.0
     }
   ],
   "qdrant": [
@@ -7865,10 +7865,10 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 1,
       "degradados": 0,
-      "uptime_pct": 0.0
+      "uptime_pct": 50.0
     }
   ],
   "site": [
@@ -8357,7 +8357,7 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 0,
       "degradados": 0,
       "uptime_pct": 100.0
@@ -8849,10 +8849,10 @@
     },
     {
       "dia": "2026-12-23",
-      "checks": 1,
+      "checks": 2,
       "falhas": 1,
       "degradados": 0,
-      "uptime_pct": 0.0
+      "uptime_pct": 50.0
     }
   ]
 }
