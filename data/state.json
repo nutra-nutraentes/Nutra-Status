@@ -16,7 +16,7 @@
   "api-web": {
     "status": "offline",
     "desde": "2026-12-23T01:37:20.782961543Z",
-    "ultimo_aviso": "2026-12-25T01:36:45.362461041Z",
+    "ultimo_aviso": "2026-12-25T08:44:48.921794226Z",
     "issue": 153,
     "incidente": "api-web-1797989840"
   },
@@ -30,7 +30,7 @@
   "cloudflare": {
     "status": "degradado",
     "desde": "2026-10-15T13:19:44.763452251Z",
-    "ultimo_aviso": "2026-12-25T01:36:45.362461041Z",
+    "ultimo_aviso": "2026-12-25T08:44:48.921794226Z",
     "issue": 1,
     "incidente": "cloudflare-1792070384"
   },
