@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T12:28:44.509572081Z",
+  "atualizado_em": "2027-01-01T20:22:29.787645110Z",
   "geral": "degradado",
   "servicos": [
     {
@@ -7,7 +7,7 @@
       "nome": "API",
       "grupo": "Plataforma",
       "status": "online",
-      "latencia_ms": 909,
+      "latencia_ms": 796,
       "desde": "2026-12-26T01:36:19.577316625Z"
     },
     {
@@ -15,7 +15,7 @@
       "nome": "API Web",
       "grupo": "Plataforma",
       "status": "online",
-      "latencia_ms": 927,
+      "latencia_ms": 718,
       "desde": "2026-12-27T09:56:44.772098822Z"
     },
     {
@@ -23,7 +23,7 @@
       "nome": "Engine",
       "grupo": "Plataforma",
       "status": "online",
-      "latencia_ms": 371,
+      "latencia_ms": 272,
       "desde": "2026-12-26T01:36:19.577316625Z"
     },
     {
@@ -31,7 +31,7 @@
       "nome": "Engine via API",
       "grupo": "Plataforma",
       "status": "online",
-      "latencia_ms": 926,
+      "latencia_ms": 799,
       "desde": "2026-12-26T01:36:19.577316625Z"
     },
     {
@@ -39,7 +39,7 @@
       "nome": "Arnut",
       "grupo": "Plataforma",
       "status": "online",
-      "latencia_ms": 375,
+      "latencia_ms": 275,
       "desde": "2026-12-26T01:36:19.577316625Z"
     },
     {
@@ -47,7 +47,7 @@
       "nome": "n8n",
       "grupo": "Plataforma",
       "status": "online",
-      "latencia_ms": 374,
+      "latencia_ms": 273,
       "desde": "2026-12-26T01:36:19.577316625Z"
     },
     {
@@ -55,7 +55,7 @@
       "nome": "EasyPanel",
       "grupo": "Plataforma",
       "status": "online",
-      "latencia_ms": 372,
+      "latencia_ms": 271,
       "desde": "2026-12-26T01:36:19.577316625Z"
     },
     {
@@ -63,7 +63,7 @@
       "nome": "Site (nutraentes.com.br)",
       "grupo": "Domínios",
       "status": "online",
-      "latencia_ms": 994,
+      "latencia_ms": 908,
       "desde": "2026-10-15T13:19:44.763452251Z"
     },
     {
@@ -79,7 +79,7 @@
       "nome": "Admin",
       "grupo": "Domínios",
       "status": "online",
-      "latencia_ms": 1699,
+      "latencia_ms": 1570,
       "desde": "2026-12-26T01:36:19.577316625Z"
     },
     {
@@ -87,7 +87,7 @@
       "nome": "Kids",
       "grupo": "Domínios",
       "status": "online",
-      "latencia_ms": 1046,
+      "latencia_ms": 1021,
       "desde": "2026-10-15T13:19:44.763452251Z"
     },
     {
@@ -95,7 +95,7 @@
       "nome": "DNS api",
       "grupo": "Domínios",
       "status": "online",
-      "latencia_ms": 376,
+      "latencia_ms": 333,
       "desde": "2026-10-15T13:19:44.763452251Z"
     },
     {
@@ -103,7 +103,7 @@
       "nome": "DNS api-web",
       "grupo": "Domínios",
       "status": "online",
-      "latencia_ms": 380,
+      "latencia_ms": 416,
       "desde": "2026-10-15T13:19:44.763452251Z"
     },
     {
@@ -111,7 +111,7 @@
       "nome": "Postgres",
       "grupo": "Bancos de dados",
       "status": "online",
-      "latencia_ms": 943,
+      "latencia_ms": 685,
       "desde": "2026-12-26T01:36:19.577316625Z"
     },
     {
@@ -119,7 +119,7 @@
       "nome": "Firebase Auth",
       "grupo": "Bancos de dados",
       "status": "online",
-      "latencia_ms": 235,
+      "latencia_ms": 185,
       "desde": "2026-10-15T13:30:27.648644115Z"
     },
     {
@@ -127,7 +127,7 @@
       "nome": "Qdrant",
       "grupo": "Bancos de dados",
       "status": "online",
-      "latencia_ms": 381,
+      "latencia_ms": 354,
       "desde": "2026-12-26T01:36:19.577316625Z"
     },
     {
@@ -135,7 +135,7 @@
       "nome": "Cloudflare (status global)",
       "grupo": "Infra externa",
       "status": "degradado",
-      "latencia_ms": 81,
+      "latencia_ms": 43,
       "desde": "2026-10-15T13:19:44.763452251Z"
     },
     {
@@ -143,7 +143,7 @@
       "nome": "Cloudflare (conta)",
       "grupo": "Infra externa",
       "status": "online",
-      "latencia_ms": 78,
+      "latencia_ms": 115,
       "desde": "2026-10-15T14:48:03.387685014Z"
     }
   ]
