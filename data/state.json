@@ -30,7 +30,7 @@
   "cloudflare": {
     "status": "degradado",
     "desde": "2026-10-15T13:19:44.763452251Z",
-    "ultimo_aviso": "2027-01-01T20:22:29.787645110Z",
+    "ultimo_aviso": "2027-01-02T08:22:43.826604411Z",
     "issue": 1,
     "incidente": "cloudflare-1792070384"
   },
